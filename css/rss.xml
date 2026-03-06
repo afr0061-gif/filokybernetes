@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+  <tittle>Filokybernetes - Blog filosófico</title>
+  <link>http://www.filokybernetes.com</link>
+  <description>Reflexiones, reseñas y ensayos de la librería filosófica Filokybernetes de Oviedo</description>
+  <language>es</language>
+  <lastBuildDate>Tue, 03 Mar 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+  <title>El estoicismo como filosofía de vida en el siglo XXI</title>
+  <link>http://www.filokybernetes.com/html/blog.html</link>
+  <description>Marco Aurelio, Epicteto y Séneca llevan siglos muetos, pero sus ideas nunca han sido tan actuales.</description>
+  <pubDate>Sun, 15 Feb 2026 00:00:00 +0000</pubDate>
+  </item>
+
+  <item>
+     <title>Nietzsche y el nihilismo: qué queda cuando Dios ha muerto</title>
+     <link>http://www.filokybernetes.com/html/blog.html</link>
+     <description>La muerte de Dios no es un evento religioso sino cultural. Nietzsche diagnostica el vacío de valores de la modernidad.</description>
+     <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
+     </item>
+
+     <item>
+        <title>Heidegger y la técnica: seguimos en peligro</title>
+        <link>http://www.filokybernetes.com/html/blog.html</link>
+        <description>La pregunta por la técnica sigue siendo la pregunta por la esencia del mundo contemporáneo.</description>
+        <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
+        </item>
+
+    </channel>
+</rss>
+

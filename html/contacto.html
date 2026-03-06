@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Filokybernetes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilo.css" type="text/css">
+</head>
+<body>
+
+    <header>
+        <h1>Filokybernetes</h1>
+        <p>Porque algunas preguntas merecen una librería</p>
+    </header>
+    
+    <nav>
+        <ul>
+           <li><a href="../index.html">Inicio</a></li>
+           <li><a href="catalogo.html">Catálogo</a></li>
+           <li><a href="blog.html">Blog filosófico</a></li>
+           <li><a href="redes.html">Comunidad</a></li>
+           <li><a href="contacto.html" class="activo">Contacto</a></li> 
+        </ul>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">Inicio</a> &rsaquo;
+            <strong>Contacto</strong>
+        </p>
+
+        <section>
+            <h2>Contacta con nosotros</h2>
+            <p>Estamos en Calle Uría 12, Oviedo. También puedes escribirnos o contactar vía telefónica</p>
+
+            <a href="https://wa.me/3460000000" target="_blank" rel="noopener">
+                📲 Escríbenos por Whatsapp
+            </a> 
+        
+        </section>
+
+        <section>
+            <h2>Formulario de contacto</h2>
+
+            <form action="#" method="post">
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+
+                <label for="fecha">Fecha preferida de visita</label>
+                <input type="date" id="fecha" name="fecha">
+
+                <label for="tema">Tema de consulta</label>
+                <select id="tema" name="tema">
+                    <option value="">-- Selecciona una opción --</option>
+                    <option value="pedido">Hacer un pedido</option>
+                    <option value="reserva">Reservar un libro</option>
+                    <option value="evento">Información sobre eventos</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <label>¿Cómo nos conociste?</label>
+                <div>
+                    <input type="radio" id="redes" name="origen" value="redes">
+                    <label for="redes">Redes sociales</label>
+                </div>
+                <div>
+                    <input type="radio" id="conocidos" name="origen" value="conocidos">
+                    <label for="conocidos">Conocidos</label>
+                </div>
+                <div>
+                    <input type="radio" id="buscador" name="origen" value="buscador">
+                    <label for="buscador">Buscador de internet</label>
+                </div>
+                <div>
+                    <input type="radio" id="prensa" name="origen" value="prensa">
+                    <label for="prensa">Prensa local</label>
+                </div>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu consulta aquí..." rows="6"></textarea>
+
+                <div>
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+                    <label for="privacidad">He leído y acepto la política de privacidad</label>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+                <button type="reset">Limpiar formulario</button>
+            
+            </form>
+
+        </section>
+
+    </main>
+
+    <aside>
+        <h3>Horario</h3>
+        <ul>
+            <li>Lunes a viernes: 09:00 - 20:00</li>
+            <li>Sábados: 10:00 - 14:00</li>
+            <li>Domingos: 10:00 - 18:00</li>
+        </ul>
+
+        <hr>
+
+        <h3>Ubicación</h3>
+        <p>Calle Uría 12</p>
+        <p>33003 Oviedo, Asturias</p>
+
+        <hr>
+
+        <h3>Contacto directo</h3>
+        <p>📞 <a href="tel:+34985670000">985 670 000</a></p>
+        <p>📧 <a href="mailto:info@filokybernetes.com">info@filokybernetes</a></p>
+        <p>📲 <a href="https://wa.me/34660000000" target="_blank" rel="noopener">Whatsapp</a></p>
+
+    </aside>
+
+    <footer>
+        <nav>
+            <a href="../index.html">Inicio</a> |
+            <a href="catalogo.html">Catálogo</a> |
+            <a href="blog.html">Blog filosófico</a> |
+            <a href="contacto.html">Contacto</a> |
+            <a href="https://www.casadellibro.com" target="_blank" rel="noopener">Casa del Libro</a> |
+            <a href="https://www.libreriacervantes.com" target="_blank" rel="noopener">Librería Cervantes</a>
+        </nav>
+        <p>&copy; 2026 Filokybernetes &mdash; Oviedo, Asturias</p>
+        <p>Diseñado por Alberto Fernández Riera | 1º ASIR</p>
+    </footer>
+</body>
+</html>

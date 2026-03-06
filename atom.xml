@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+   <title>Filokybernetes - Blog filosófico</title>
+   <link href="http://www.filokybernetes.com"/>
+   <updated>2026-03-03T00:00:00Z</updated>
+   <id>http://www.filokybernetes.com/atom.xml</id>
+   <subtitle>Reflexiones, reseñas y ensayos de la librería filosófica Filokybernetes de Oviedo</subtitle>
+
+   <entry>
+      <title>El estoicismo como filosofía de vida en el siglo XXI</title>
+      <link href="http://www.filokybernetes.com/html/blog.html"/>
+      <id>http://www.filokybernetes.com/blog/estoicismo-siglo-xxi</id>
+      <updated>2026-02-15T00:00:00Z</updated>
+      <summary>Marco Aurelio, Epicteto y Séneca llevan siglos muertos. pero sus ideas nunca han sido tan actuales.</summary>
+    </entry>  
+
+    <entry>
+       <title>Nietzsche y el nihilismo: qué queda cuando Dios ha muerto</title>
+       <link href="http://www.filokybernetes.com/html/blog.html"/>
+       <id>http://www.filokybernetes.com/blog/nietzsche-nihilismo</id>
+       <updated>2026-01-28T00:00:00Z</updated>
+       <summary>La muerte de Dios no es un evento religioso sino cultural. Nietzsche diagnostica el vacío de valores de la modernidad.</summary>
+    </entry>
+
+    <entry>
+       <title>Heidegger y la técnica: seguimos en peligro</title>
+       <link href="https://www.filokybernetes.com/html/blog.html"/>
+       <id>http://www.filokybernetes.com/blog/heidegger-tecnica</id>
+       <updated>2026-01-10T00:00:00Z</updated>
+       <summary>La pregunta por la técnica sigue siendo la pregunta por la esencia del mundo contemporáneo.</summary>
+    </entry>
+
+</feed>    
